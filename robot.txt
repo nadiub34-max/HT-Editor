@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nadiub34-max.github.io/HT-Editor/sitemap.xml
